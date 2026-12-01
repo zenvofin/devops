@@ -21,7 +21,7 @@ services:
       - '5432:5432'
 
   seq:
-    image: datalust/seq:2025.2@sha256:c211452d7f9b7c124a6883d8fa1ad833f276e4aaee3b626beab1eb9675364708
+    image: datalust/seq:2026.2@sha256:a3fd7be209010dc29f8af916f0cd4052eaf393e60cf264e70b6178e8b0cbebf4
     container_name: seq
     restart: unless-stopped
     environment:
